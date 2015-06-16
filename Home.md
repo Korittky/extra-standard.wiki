@@ -11,8 +11,8 @@ Dieses Open-Source-Projekt wird von der **Deutschen Renten Versicherung** (http:
 
 <table cellpadding='20' border='0'>
 <blockquote><tr>
-<blockquote><td><a href='http://www.deutsche-rentenversicherung.de'><img src='../images/logo-drv.png' /></a></td>
-<td><a href='http://www.rentenservice.com'><img src='../images/logo-deutschepost.png' /></a>
+<blockquote><td><a href='http://www.deutsche-rentenversicherung.de'><img src='wiki/images/logo-drv.png' /></a></td>
+<td><a href='http://www.rentenservice.com'><img src='wiki/images/logo-deutschepost.png' /></a>
 </td>
 </blockquote></tr>
 </table></blockquote>
