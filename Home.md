@@ -22,3 +22,4 @@ Die Continuous-Integration-Plattform wurde von **CloudBees** DEV@cloud für Open
 
 [![images/cloudbees-build.png](images/cloudbees-build.png)](https://extra-standard.ci.cloudbees.com)
 [[images/cloudbees-build.png]]
+![](images/cloudbees-build.png)
