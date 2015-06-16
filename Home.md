@@ -20,4 +20,4 @@ Dieses Open-Source-Projekt wird von der **Deutschen Renten Versicherung** (http:
 
 Die Continuous-Integration-Plattform wurde von **CloudBees** DEV@cloud für Open-Source kostenlos zur Verfügung gestellt!
 
-[![cloudbees-build-logo](../images/cloudbees-build.png)](https://extra-standard.ci.cloudbees.com)
+[![cloudbees-build-logo](wiki/images/cloudbees-build.png)](https://extra-standard.ci.cloudbees.com)
