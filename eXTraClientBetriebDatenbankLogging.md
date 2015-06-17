@@ -7,7 +7,7 @@ In der eXTra-Datenbank werden die Fachverfahren verwaltet und die Kommunikations
 
 ## Konfigurationsbeispiel Anhang des Fachverfahrens Sterbedatenaustausch Ausland ##
 
-Das Datenbankmodell für die Konfiguration ist unter [eXTraClientBetriebDatenbank](eXTraClientBetriebDatenbank.md) dokumentiert. Der Datenaustauch besteht aus drei Schritten. Details siehe [eXTraSterbedatenVerfahren](eXTraSterbedatenVerfahren.md):
+Das Datenbankmodell für die Konfiguration ist unter [eXTraClientBetriebDatenbank](eXTraClientBetriebDatenbank) dokumentiert. Der Datenaustauch besteht aus drei Schritten. Details siehe [eXTraSterbedatenVerfahren](eXTraSterbedatenVerfahren):
 
   1. PHASE1: Senden der fachlichen Daten an eine eXTra Server
   1. PHASE2: Sender fordert die Verarbeitungsergebnisse des Fachvverfahren an.
