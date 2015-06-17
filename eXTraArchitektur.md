@@ -5,7 +5,7 @@
 * [eXTra-Architektur](#extra-architektur)
 * [Analogie zum Briefumschlag und Brief](#analogie-zum-briefumschlag-und-brief)
 * [Client- und Server-Kommunikation](#client--und-server-kommunikation)
-* [Ebenen, Kommunikation und Rollen](#ebenen,-kommunikation-und-rollen)
+* [Ebenen, Kommunikation und Rollen](#ebenen-kommunikation-und-rollen)
 * [Profilierung](#profilierung)
 * [Plugins](#plugins)
 
@@ -15,7 +15,7 @@ eXTra (**Briefumschlag**) schreibt die Struktur der zu transportierenden Daten (
 
 ![extra-arc-briefumschlag.jpg](../wiki/images/extra-arc-briefumschlag.jpg)
 
-## Client- und Server-Kommunikation
+# Client- und Server-Kommunikation #
 
 eXTra basiert auf einer **Client-** und **Server-Architektur**.
 
