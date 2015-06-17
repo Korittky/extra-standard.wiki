@@ -23,8 +23,8 @@ In jeder Phase können folgende Dinge geprüft werden:
 
 Beispiel Fachverfahren Sterbedaten:
 
-| | Phase 1 | Phase 2 | Phase 3 |
-|:|:--------|:--------|:--------|
+|  | Phase 1 | Phase 2 | Phase 3 |
+|:---|:--------|:--------|:--------|
 | Input-Dateien | X | - | - |
 | Output-Dateien | - | X | - |
 | Datenbank-Output | X | X | X |
