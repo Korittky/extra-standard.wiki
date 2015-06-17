@@ -1,6 +1,3 @@
-**Inhaltsverzeichnis**
-
-
 # Nachverfolgung des Nachrichtenaustauchs in der Datenbank #
 
 In der eXTra-Datenbank werden die Fachverfahren verwaltet und die Kommunikationsabläufe protokolliert. Anhang der Fachverfahren "Sterbedatenaustausch Ausland" werde folgende Punkte dargestellt:
