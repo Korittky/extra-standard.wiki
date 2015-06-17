@@ -4,11 +4,9 @@ Im folgenden wird aus Erfahrungswerten, die bei der Entwicklung der Fachverfahre
 
 Das Vorgehensmodell im Überblick:
 
-![http://extra-standard.googlecode.com/svn/wiki/images/procedure-creation-model.png](http://extra-standard.googlecode.com/svn/wiki/images/procedure-creation-model.png)
+![procedure-creation-model.png](../wiki/images/procedure-creation-model.png)
 
 Das Vorgehensmodell besteht aus folgenden Schritten:
-
-
 
 ## Anforderungen definieren ##
 
@@ -75,14 +73,14 @@ Zunächst muss die notwendige Infrastruktur aufgebaut werden. Diese besteht aus:
     * eXTra-Client Auslieferung
     * Auslieferungen der Fachverfahren _extra-sterbedaten-ausland_ und _extra-scenario-sendfetch_ (zu Anschauungszwecken)
     * Einem Ordner für das neue Fachverfahren
-  * [eXTra-Client Datenbank](eXTraClientBetriebDatenbank.md). Aktuell wird Oracle als Datenbank unterstützt. Es bietet sich an, das Fachverfahren lokal mit Oracle XE zu entwickeln. (Weitere Datenbankunterstützung ist angedacht.)
+  * [eXTra-Client Datenbank](eXTraClientBetriebDatenbank). Aktuell wird Oracle als Datenbank unterstützt. Es bietet sich an, das Fachverfahren lokal mit Oracle XE zu entwickeln. (Weitere Datenbankunterstützung ist angedacht.)
   * [soapUI](http://www.soapui.org) (simuliert den eXTra-Server)
   * Java Laufzeitumgebung (Version 6 ist getestet)
   * [flyway](http://flywaydb.org) (Optionales Werkzeug für die Datenbank-Verwaltung)
 
 ### Entwicklungsversion (Verzeichisse) ###
 
-Als Basis für neue Fachverfahren empfiehlt es sich, die beiden bestehenden Fachverfahren Sterbedatenabgleich und Send-Fetch als Ausgangsbasis zu verwenden. Insbesondere wenn das neu zu entwickelnde Fachverfahren große Ähnlichkeit mit einem bestehenden aufweist. Durch Auspacken der Auslieferungsversionen sollte folgende Verzeichnis-Grundstruktur aufgebaut werden (siehe [Betriebsanleitung](eXTraClientBetriebsanleitung.md):
+Als Basis für neue Fachverfahren empfiehlt es sich, die beiden bestehenden Fachverfahren Sterbedatenabgleich und Send-Fetch als Ausgangsbasis zu verwenden. Insbesondere wenn das neu zu entwickelnde Fachverfahren große Ähnlichkeit mit einem bestehenden aufweist. Durch Auspacken der Auslieferungsversionen sollte folgende Verzeichnis-Grundstruktur aufgebaut werden (siehe [Betriebsanleitung](eXTraClientBetriebsanleitung):
 ```
 D:\eXTra
 - extra-client
@@ -162,14 +160,14 @@ ausgeführt werden ([flyway Befehlsübersicht](http://flywaydb.org/documentation
 
 Ein wichtiges Werkzeug für die Entwicklung und den Test eines Fachverfahrens ist soapUI. Mit soapUI kann sowohl der eXTra-Server simuliert werden als auch die Kommunikationsabläufe (Requests und Responses in den einzelnen Phasen) verfeinert werden. Die Demo-Fachverfahren enthalten jeweils ein soapUI Projekt (im Ordner _soapUI_) in dem die Requests und Responses abgelegt sind (kann als Basis für die eigene Entwicklung dienen):
 
-![http://extra-standard.googlecode.com/svn/wiki/images/extra-demo-sterbedaten-soapui.png](http://extra-standard.googlecode.com/svn/wiki/images/extra-demo-sterbedaten-soapui.png)
+![extra-demo-sterbedaten-soapui.png](../wiki/images/extra-demo-sterbedaten-soapui.png)
 
 ## Konfiguration des Fachverfahren ##
 
 ### Datenbankscript für das Fachverfahren ###
 Zur Zeit muss ein neues Fachverfahren noch über ein Datenbank-Script im Stammdatenbereich der eXTra-Datenbank registriert werden:
 
-![http://extra-standard.googlecode.com/svn/wiki/images/extra-betrieb-db-stamm.png](http://extra-standard.googlecode.com/svn/wiki/images/extra-betrieb-db-stamm.png)
+![extra-betrieb-db-stamm.png](../wiki/images/extra-betrieb-db-stamm.png)
 
 Beispiel:
   * Der Mandant 'DRV' wird eingetragen
@@ -240,7 +238,7 @@ Für jede Phase muss nun eine Profil-Datei erstellt werden. In dieser Datei wird
 Zu den XML-Elementen müssen in den Konfigurationsdateien Plugins und XML-Builder zugeordnet werden.
 
 ### Konfigurationsdateien erstellen ###
-Für jede Phase müssen die beiden [Konfigurationsdateien](eXTraClientBetriebKonfigurationsdateien.md) [extra-properties-basic.properties](eXTraClientBetriebConfigBasis.md) und [extra-properties-user.properties](eXTraClientBetriebConfigUser.md) erstellt werden (am besten, indem sie aus einem Beispiel kopiert und angepasst werden). Beide Dateien sind in Bereiche unterteilt
+Für jede Phase müssen die beiden [Konfigurationsdateien](eXTraClientBetriebKonfigurationsdateien) [extra-properties-basic.properties](eXTraClientBetriebConfigBasis) und [extra-properties-user.properties](eXTraClientBetriebConfigUser) erstellt werden (am besten, indem sie aus einem Beispiel kopiert und angepasst werden). Beide Dateien sind in Bereiche unterteilt
 
 #### extra-properties-basic.properties ####
 
@@ -261,11 +259,11 @@ plugins.execution=executionPersistenceJpa
 
 Von Interesse sind _dataplugin_, _outputplugin_ und _responseprocessplugin_. _configplugin_ und _execution_ besitzen nur eine Implementierung und können nicht geändert werden.
 
-  * Im obigen Beispiel wird die Datenbeschaffung durch das [fileDataPlugin](eXTraClientPluginFileDataPlugin.md) durchgeführt.
-  * Die Kommunikation mit dem Server wird von dem [wsOutputPlugin](eXTraClientPluginWsOutputPlugin.md) durchgeführt.
-  * Die Server-Ergebnisse werden von dem [acknowledgePhase1ResponseProcessPlugin](eXTraClientPluginAcknowledgePhase1ResponseProcessPlugin.md) verarbeitet
+  * Im obigen Beispiel wird die Datenbeschaffung durch das [fileDataPlugin](eXTraClientPluginFileDataPlugin) durchgeführt.
+  * Die Kommunikation mit dem Server wird von dem [wsOutputPlugin](eXTraClientPluginWsOutputPlugin) durchgeführt.
+  * Die Server-Ergebnisse werden von dem [acknowledgePhase1ResponseProcessPlugin](eXTraClientPluginAcknowledgePhase1ResponseProcessPlugin) verarbeitet
 
-Eine Übersicht mit Dokumentation aller Plugins findet sich [hier](eXTraClientBetriebPlugins.md).
+Eine Übersicht mit Dokumentation aller Plugins findet sich [hier](eXTraClientBetriebPlugins).
 ##### XML-Builder auswählen #####
 
 Analog zu den Plugins existiert für die XML-Builder ein eigener Bereich:
