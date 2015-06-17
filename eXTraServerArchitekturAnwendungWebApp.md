@@ -8,7 +8,7 @@
 
 # Philosophie des eXTra-Servers Webanwendung #
 
-Ein eXTra-Server (im Sprachgebrauch von DSRV: [Single Point of Contact - SPoC](http://extra-standard.googlecode.com/svn/wiki/presentations/extra-server-anforderungen-architektur-impl-dsrv.pdf)) beinhaltet im Prinzip zwei Aufgaben:
+Ein eXTra-Server (im Sprachgebrauch von DSRV: [Single Point of Contact - SPoC](presentations/extra-server-anforderungen-architektur-impl-dsrv.pdf)) beinhaltet im Prinzip zwei Aufgaben:
   * **Routing** und **Transformation**: Empfang einer Nachricht und weiterleiten dieser Nachricht an ein bestimmtes Zielsystem.
     * Konkret wird eine eXTra-Nachricht empfangen und anschließend über mehrere Transformatoren an eine Fachanwendung weitergereicht.
     * Es kann wiederum eine eXTra-Client angesprochen werden.
