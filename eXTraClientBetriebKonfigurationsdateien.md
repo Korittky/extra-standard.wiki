@@ -1,8 +1,9 @@
 # Konfigurationsdateien #
 
 Ein Fachverfahren wird in folgenden Dateien konfiguriert:
-| **Datei** | **Beschreibung** |
-|:----------|:-----------------|
+
+| Datei | Beschreibung |
+|:--|:--|
 | [extra-global.properties](eXTraClientGlobalConfig.md) | Globale Konfigurationsdatei. In dieser Datei werden werden z.B. die Verbindungsparameter zur Datenbank konfiguriert. |
 | [extra-properties-basic.properties](eXTraClientBetriebConfigBasis.md) | Zentrale Konfigurationsdatei. Besteht aus Attribut-Werte Paaren (Java-properties Format). In dieser Datei werden z.B. das Fachverfahren, die Plugins und die XML-Builder konfiguriert. |
 | [extra-properties-user.properties](eXTraClientBetriebConfigUser.md) | Ergänzende/überschreibende Einstellungen. Üblicherweise sind hier die Verbindungsparameter zur Webservice-Zieladresse abgelegt. |
