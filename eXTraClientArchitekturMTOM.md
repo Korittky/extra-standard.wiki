@@ -3,7 +3,7 @@
 
 Derzeit ist eXTra nicht dafür gedacht, dass große Dateien auch versendet und empfangen werden können, da die Dateien als Daten innerhalb der XML-Datei eingefügt werden.
 
-Problembeschreibung und Infos: https://code.google.com/p/extra-standard/issues/detail?id=76
+Problembeschreibung und Infos: https://github.com/extra-standard/extra-standard/issues/76
 
 # MTOM Umstellung Hintergrunde und schrittweise Einführung #
 
