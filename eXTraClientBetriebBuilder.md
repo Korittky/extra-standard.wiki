@@ -43,7 +43,7 @@ Die meisten XML-Builder sind genau einem Profil-Element zugeordnet. Deshalb müs
 | requestTransportHeaderBuilder | req:TransportHeader | de.extra.client.core.builder.impl.request.RequestTransportHeaderBuilder |
 | transportBodyCharSequenceBuilder | xcpt:CharSequence | de.extra.client.core.builder.impl.components.TransportBodyCharSequenceBuilder |
 | transportBodyDataBuilder | xcpt:Data | de.extra.client.core.builder.impl.components.TransportBodyDataBuilder |
-| !transportBodyFileInputBase64CharSequenceBuilder | xcpt:Base64CharSequence | de.extra.client.core.builder.impl.components.TransportBodyFileInputBase64CharSequenceBuilder |
+| transportBodyFileInputBase64CharSequenceBuilder | xcpt:Base64CharSequence | de.extra.client.core.builder.impl.components.TransportBodyFileInputBase64CharSequenceBuilder |
 | transportBodyRequestConfirmationOfReceiptSequenceBuilder | xcpt:ElementSequence | de.extra.client.core.builder.impl.components.TransportBodyRequestConfirmationOfReceiptSequenceBuilder |
 | transportBodyRequestListOfConfirmationOfReceiptSequenceBuilder | xcpt:ElementSequence | de.extra.client.core.builder.impl.components.TransportBodyRequestListOfConfirmationOfReceiptSequenceBuilder |
 | [transportBodyRequestQueryElementSequenceBuilder](eXTraClientXMLBuilderTransportBodyRequestQueryElementSequenceBuilder) | xcpt:ElementSequence | de.extra.client.core.builder.impl.components.TransportBodyRequestQueryElementSequenceBuilder |
