@@ -36,12 +36,12 @@ Anbei sind einige gute Artikel zu Webservice- bzw. SOAP-Attachment:
 
 
 Zweiter Vorschlag: Nutzung von MapReduce-Framework wie Hadoop, um große XML-Datei parsen zu können. Folgende Infos sind interessant:
-  * http://heise.de/-1763366
-  * http://goo.gl/OG2m5
-  * http://goo.gl/48ATs
-  * http://goo.gl/MIbWE
-  * http://goo.gl/ez13f
-  * http://goo.gl/gBmO9
+  * [Terracotta: In-Memory ohne Appliance](http://heise.de/-1763366)
+  * [Hadoop, Humongus XML files and ODI](http://goo.gl/OG2m5)
+  * [Hadoop for Data Analytics: Implementing a Weblog Parser](http://goo.gl/48ATs)
+  * [Hadoop in Practice](http://goo.gl/MIbWE)
+  * [Parsing large XML to TSV](http://goo.gl/ez13f)
+  * [Processing XML in Hadoop](http://goo.gl/gBmO9)
 
 
 ## c) Spezifizierung bzw. Sematik von Plugins ##
