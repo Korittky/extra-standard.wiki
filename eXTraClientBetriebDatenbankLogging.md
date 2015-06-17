@@ -1,6 +1,3 @@
-**Inhaltsverzeichnis**
-
-
 # Nachverfolgung des Nachrichtenaustauchs in der Datenbank #
 
 In der eXTra-Datenbank werden die Fachverfahren verwaltet und die Kommunikationsabläufe protokolliert. Anhang der Fachverfahren "Sterbedatenaustausch Ausland" werde folgende Punkte dargestellt:
@@ -10,7 +7,7 @@ In der eXTra-Datenbank werden die Fachverfahren verwaltet und die Kommunikations
 
 ## Konfigurationsbeispiel Anhang des Fachverfahrens Sterbedatenaustausch Ausland ##
 
-Das Datenbankmodell für die Konfiguration ist unter [eXTraClientBetriebDatenbank](eXTraClientBetriebDatenbank.md) dokumentiert. Der Datenaustauch besteht aus drei Schritten. Details siehe [eXTraSterbedatenVerfahren](eXTraSterbedatenVerfahren.md):
+Das Datenbankmodell für die Konfiguration ist unter [eXTraClientBetriebDatenbank](eXTraClientBetriebDatenbank) dokumentiert. Der Datenaustauch besteht aus drei Schritten. Details siehe [eXTraSterbedatenVerfahren](eXTraSterbedatenVerfahren):
 
   1. PHASE1: Senden der fachlichen Daten an eine eXTra Server
   1. PHASE2: Sender fordert die Verarbeitungsergebnisse des Fachvverfahren an.
@@ -20,7 +17,7 @@ Dabei erfolgen die Schritte PHASE2 und PHASE3 abhängig voneinander. Die Bestät
 
 Konfiguration für das Fachverfahren Sterbedatenabgleich sieht wie folgt aus:
 
-![http://extra-standard.googlecode.com/svn/wiki/images/eXTra-konfiguration-sterbemeldungausland.jpg](http://extra-standard.googlecode.com/svn/wiki/images/eXTra-konfiguration-sterbemeldungausland.jpg)
+![eXTra-konfiguration-sterbemeldungausland.jpg](../wiki/images/eXTra-konfiguration-sterbemeldungausland.jpg)
 
 ## Nachverfolgung gesamter PHASEN ##
 
@@ -81,7 +78,7 @@ and  COMMUNICATION_PROTOCOL.INPUT_DATA_QUALIFIER = 'CONTENT'
 Die Ergebnisse dieser Abfrage sehen wie folgt aus:
 
 
-![http://extra-standard.googlecode.com/svn/wiki/images/dblog-sterbedatenausland-phase1.jpg](http://extra-standard.googlecode.com/svn/wiki/images/dblog-sterbedatenausland-phase1.jpg)
+![dblog-sterbedatenausland-phase1.jpg](../wiki/images/dblog-sterbedatenausland-phase1.jpg)
 
 Über die Datenbank können folgende Sachverhalte nachvollzogen werden:
 
@@ -121,7 +118,7 @@ and PROCEDURE.NAME = 'SterbemeldungAusland'
 Die Ergebnisse dieser Abfrage sehen wie folgt aus:
 
 
-![http://extra-standard.googlecode.com/svn/wiki/images/dblog-sterbedatenausland-phase2.jpg](http://extra-standard.googlecode.com/svn/wiki/images/dblog-sterbedatenausland-phase2.jpg)
+![dblog-sterbedatenausland-phase2.jpg](../wiki/images/dblog-sterbedatenausland-phase2.jpg)
 
 Über die Datenbank können folgende Punkte nachvolzogen werden:
 
@@ -168,7 +165,7 @@ and PROCEDURE.NAME = 'SterbemeldungAusland'
 Die Ergebnisse dieser Abfrage sehen wie folgt aus:
 
 
-![http://extra-standard.googlecode.com/svn/wiki/images/dblog-sterbedatenausland-phase3.jpg](http://extra-standard.googlecode.com/svn/wiki/images/dblog-sterbedatenausland-phase3.jpg)
+![dblog-sterbedatenausland-phase3.jpg](../wiki/images/dblog-sterbedatenausland-phase3.jpg)
 
 Die Ergebnisse der Ausführung der PHASE3 zeigen, dass die in der PHASE2  abgeholten Daten mit dem INPUT\_IDENTIFIER (RESPONSE\_ID des Servers) 110016, 110017, 110018 erfolgreich von der Fachanwendung verarbeitet worden sind und gegenüber dem Server bestätigt wurden.
 

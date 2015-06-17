@@ -16,7 +16,10 @@ In dieser Konfigurationsdatei ist die Basiskonfiguration des Fachverfahrens unte
 
 ## Beispiel ##
 
-**Fachverfahren Sterbedatenaustausch Phase 1**# =========================================================
+
+**Fachverfahren Sterbedatenaustausch Phase 1**
+```
+# =========================================================
 # == Sterbedatenaustausch Ausland zwischen DSRV und DPRS ==
 # == Basiskonfigurationsdatei Phase 1 Italien            ==
 # == Muss im allgemeinen nicht mehr angepasst werden!    ==
@@ -76,4 +79,5 @@ message.builder.transport.attributes.extraProfile=http://www.extra-standard.de/p
 # -------------------------------
 builder.xplg.DataTransforms1=dataTransformConfigurablePluginsBuilder
 builder.xplg.DataSource=dataSourceConfigurablePluginsBuilder
-builder.xcpt.ElementSequence=transportBodyRequestQueryElementSequenceBuilder```
+builder.xcpt.ElementSequence=transportBodyRequestQueryElementSequenceBuilder
+```

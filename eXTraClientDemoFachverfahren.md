@@ -2,8 +2,6 @@
 
 Im folgenden wird gezeigt, wie das Fachverfahren _Sterbedatenabgleich_ in einer Testumgebung (eXTra-Server wird mit soapUI simuliert) durchgeführt werden kann.
 
-
-
 ## Kurze Beschreibung des Fachverfahrens ##
 
 Das Fachverfahren ist in drei Phasen aufgeteilt:
@@ -14,7 +12,7 @@ Das Fachverfahren ist in drei Phasen aufgeteilt:
 
 ## Fachverfahren einrichten ##
 
-Das Fachverfahren wird wie in der [Betriebsanleitung](eXTraClientBetriebsanleitung.md) beschrieben konfiguriert und eingerichtet. Folgende Verzeichnisstruktur ergibt sich:
+Das Fachverfahren wird wie in der [Betriebsanleitung](eXTraClientBetriebsanleitung) beschrieben konfiguriert und eingerichtet. Folgende Verzeichnisstruktur ergibt sich:
 
 ```
 D:\eXTra
@@ -43,17 +41,17 @@ D:\eXTra
       + luxemburg
 ```
 
-Die [eXTra-Client Datenbank](eXTraClientBetriebDatenbank.md) (Oracle XE) ist mit dem Werkzeug _flyway_ aufgebaut worden.
+Die [eXTra-Client Datenbank](eXTraClientBetriebDatenbank) (Oracle XE) ist mit dem Werkzeug _flyway_ aufgebaut worden.
 
 ## Server simulieren (soapUI Projekt starten) ##
 
 Im Auslieferungsarchiv des Fachverfahrens befindet sich auch ein soapUI-Projekt mit dem der eXTra-Server simuliert wird. Für die möglichen Server-Responses sind Mock-Services eingerichtet:
 
-![http://extra-standard.googlecode.com/svn/wiki/images/extra-demo-sterbedaten-soapui.png](http://extra-standard.googlecode.com/svn/wiki/images/extra-demo-sterbedaten-soapui.png)
+![extra-demo-sterbedaten-soapui.png](../wiki/images/extra-demo-sterbedaten-soapui.png)
 
 Für jeden Service wird eine Adresse angegeben:
 
-![http://extra-standard.googlecode.com/svn/wiki/images/extra-demo-sterbedaten-soapui-service.png](http://extra-standard.googlecode.com/svn/wiki/images/extra-demo-sterbedaten-soapui-service.png)
+![extra-demo-sterbedaten-soapui-service.png](../wiki/images/extra-demo-sterbedaten-soapui-service.png)
 
 Diese Adresse ist in der Konfigurationsdatei _extra-properties-user.properties_ eingetragen:
 
@@ -72,9 +70,9 @@ In Phase 1 sendet der eXTra-Client alle Dateien aus dem Verzeichnis _work/input_
 
 In soapUI wird die Kommunikation für jeden Aufruf protokolliert und läßt sich dort einsehen:
 
-![http://extra-standard.googlecode.com/svn/wiki/images/extra-demo-sterbedaten-soapui-execute.png](http://extra-standard.googlecode.com/svn/wiki/images/extra-demo-sterbedaten-soapui-execute.png)
+![extra-demo-sterbedaten-soapui-execute.png](../wiki/images/extra-demo-sterbedaten-soapui-execute.png)
 
-Jeder eXTra-Client Nachricht ist in der [eXTra-Client Datenbank](eXTraClientBetriebDatenbank.md) ein Eintrag in der Tabelle _EXECUTION_ zugeordnet. Folgendes SQL liefert eine Übersicht über den Kommunikationsablauf:
+Jeder eXTra-Client Nachricht ist in der [eXTra-Client Datenbank](eXTraClientBetriebDatenbank) ein Eintrag in der Tabelle _EXECUTION_ zugeordnet. Folgendes SQL liefert eine Übersicht über den Kommunikationsablauf:
 
 ```
 select EX.ID AS "Ex.Id", INP.ID AS "In.ID", EX.PHASE,
@@ -113,4 +111,4 @@ Der eXTra-Client bestätigt die erfolgreich verarbeiteten Dateien.
 
 ## Fehlerbehandlung ##
 
-Im soapUI-Projekt sind für die möglichen Fehlerfälle Server-Antworten vorbereitet. Durch Änderung der Webservice-Adresse in der Konfigurations-Datei [extra-properties-user.properties](eXTraClientBetriebConfigUser.md) kann ein fehlerhafter Kommunikationsablauf simuliert werden.
+Im soapUI-Projekt sind für die möglichen Fehlerfälle Server-Antworten vorbereitet. Durch Änderung der Webservice-Adresse in der Konfigurations-Datei [extra-properties-user.properties](eXTraClientBetriebConfigUser) kann ein fehlerhafter Kommunikationsablauf simuliert werden.

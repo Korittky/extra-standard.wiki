@@ -2,9 +2,6 @@
 
 Hier wird der Entwicklungsprozess, die Entwicklungsumgebung und die Coding-Regeln definiert.
 
-**Inhaltsverzeichnis**
-
-
 
 # Entwicklungsumgebung #
   * Java 6
@@ -34,7 +31,7 @@ Dabei ist zu beachten, dass es sich bei den Projekten bereits um Maven-Projekte 
 
 Auch wenn es sich bereits um Maven-Projekte handelt, müssen die Projekte im Eclipse nur als "Projekte" ausgecheckt werden. Ein auschecken als Java-Projekt führt z.B. zu Problemen bei der Paketstruktur.
 
-![http://extra-standard.googlecode.com/svn/wiki/images/SVNCheckout.png](http://extra-standard.googlecode.com/svn/wiki/images/SVNCheckout.png)
+![SVNCheckout.png](../wiki/images/SVNCheckout.png)
 
 ## Konvertieren in Maven-Projekt ##
 
@@ -42,7 +39,7 @@ Nach dem erfolgreichen Import in den eigenen Workspace müssen die Projekte noch
 Dies geschieht über das Kontext-Menü. Hierzu sollte dann aber das Plugin m2e installiert sein.
 Danach kann normal mit dem Projekt gearbeitet werden.
 
-![http://extra-standard.googlecode.com/svn/wiki/images/toMavenContext.png](http://extra-standard.googlecode.com/svn/wiki/images/toMavenContext.png)
+![toMavenContext.png](../wiki/images/toMavenContext.png)
 
 
 # Continuous Intergration (CI) Jenkins für eXTra-Projekt #
@@ -50,7 +47,7 @@ Danach kann normal mit dem Projekt gearbeitet werden.
 
   * So sehen die Maven-Module in Jenkins CloudBees aus:
 
-![http://extra-standard.googlecode.com/svn/wiki/images/jenkins-extra-cloudbees-modules.jpg](http://extra-standard.googlecode.com/svn/wiki/images/jenkins-extra-cloudbees-modules.jpg)
+![jenkins-extra-cloudbees-modules.jpg](../wiki/images/jenkins-extra-cloudbees-modules.jpg)
 
 
 # Maven Repository #

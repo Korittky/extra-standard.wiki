@@ -1,9 +1,5 @@
 # eXTra-CLI-Anwendungsarchitektur (Command Line Interface) #
 
-**Inhaltsverzeichnis**
-
-
-
 # Philosophie des eXTra-Clients #
 Bisherige Versuche Außenstehenden einen Beispiel-eXTra-Client zur Verfügung zu stellen, scheiterten bisher meist daran, dass der verwendete Client sehr starr auf ein Verfahren und die vorhandene Infrastruktur vor Ort zugeschnitten war.
 Anpassungen in einem der beiden Punkte, führten zwangsläufig immer zu programmatischen Änderungen, die in die Grundstrukturen des Clients eingreifen mussten.
@@ -20,11 +16,11 @@ Um diese Ziele zu erreichen, wurde zugunsten eines Plugin-Systems auf eine starr
 So lässt sich der Client individuell auf die Bedürfnisse des jeweiligen Verfahrens und der Systemumgebung, in der er verwendet werden soll, anpassen.
 Die Plugins haben dazu fest definierte Schnittstellen nach außen, über welche sie untereinander kommunizieren. Die Implementierungsabhängigkeit der einzelnen Plugins und Core-Library wird wie folgt definiert:
 
-![http://extra-standard.googlecode.com/svn/wiki/images/extra-cli-app-architecture.png](http://extra-standard.googlecode.com/svn/wiki/images/extra-cli-app-architecture.png)
+![extra-cli-app-architecture.png](../wiki/images/extra-cli-app-architecture.png)
 
 Folgende Interfaces stehen als zentrale Schnittstellen in der eXTra-Verarbeitung zur Verfügung:
 
-![http://extra-standard.googlecode.com/svn/wiki/images/extra-plugin-interfaces.png](http://extra-standard.googlecode.com/svn/wiki/images/extra-plugin-interfaces.png)
+![extra-plugin-interfaces.png](../wiki/images/extra-plugin-interfaces.png)
 
 In Core-Library (extra-core) der Klasse _ClientCore_ in der Methode _buildRequest_ werden die einzelnen Aufrufe der Plugins gesteuert. Mit Hilfe des folgenden Sequenzdiagramms wird der Sachverhalt grafisch dargestellt:
 

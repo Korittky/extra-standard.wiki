@@ -4,6 +4,8 @@ In dieser Konfigurationsdatei können mandantenspezifische Einstellungen vorgeno
 ## Beispiel ##
 
 **Mandanten-Konfiguration**
+
+```
 # ================================
 # == Webservices (eXTra Server) ==
 # ================================
@@ -12,4 +14,5 @@ plugins.outputplugin.wsOutputPlugin.endpoint.url=http://localhost:8088/mockExtra
 
 # Fuer interne Tests ohne Webservice-Aufruf kann ein 'dummyOutputPlugin' verwendet werden
 # dazu folgende Zeile auskommentieren: 
-#plugins.outputplugin=dummyOutputPlugin```
+#plugins.outputplugin=dummyOutputPlugin
+```

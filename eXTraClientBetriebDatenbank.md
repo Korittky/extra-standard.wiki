@@ -9,13 +9,13 @@ Das Datenbank-Schema läßt sich in die beiden Bereich _Stammdaten_ und _Ausfüh
   * Eine _PROCEDURE_ besitzt einen _PROCEDURE\_TYPE_
   * Ein _PROCEDURE\_TYPE_ enthält mehrere _PROCEDURE\_PHASE\_CONFIGURATION_
   * Eine _PROCEDURE\_PHASE\_CONFIGURATION_ kann einen Nachfolger besitzen
-![http://extra-standard.googlecode.com/svn/wiki/images/extra-betrieb-db-stamm.png](http://extra-standard.googlecode.com/svn/wiki/images/extra-betrieb-db-stamm.png)
+![extra-betrieb-db-stamm.png](../wiki/images/extra-betrieb-db-stamm.png)
 
 ### Beispiel einer Konfiguration ###
 
 Konfiguration für die Procedure Sterbedatenabgleich sieht wie folgt aus:
 
-![http://extra-standard.googlecode.com/svn/wiki/images/eXTra-konfiguration-sterbemeldungausland.jpg](http://extra-standard.googlecode.com/svn/wiki/images/eXTra-konfiguration-sterbemeldungausland.jpg)
+![eXTra-konfiguration-sterbemeldungausland.jpg](../wiki/images/eXTra-konfiguration-sterbemeldungausland.jpg)
 
 Damit wird festgehalten, dass die Procedure aus 3 Phasen besteht. Die Phasen werden mit der Phase1  , Phase 2 und Phase 3 benannt.
 Die Phase3 folgt der Phase 2.
@@ -28,4 +28,4 @@ Die Phase3 folgt der Phase 2.
   * Jede _EXECUTION_ sind mehrere _COMMUNICATION\_PROTOCOL_ Einträge zugeordnet
     * In Laufe einer Execution können mehrere Dateien zwischen Systemen ausgetauscht werden. Die Daten einer Austausch werden in der Tabelle COMMUNICATION\_PROTOCOL festgehalten. Dazugehören RequestId und ResponseId, ReturnCodes, Identifier sowie einen Hashcode bei der Dateien.
 
-![http://extra-standard.googlecode.com/svn/wiki/images/extra-betrieb-db-execution.png](http://extra-standard.googlecode.com/svn/wiki/images/extra-betrieb-db-execution.png)
+![extra-betrieb-db-execution.png](../wiki/images/extra-betrieb-db-execution.png)

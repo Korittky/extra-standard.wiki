@@ -9,6 +9,8 @@ In dieser Konfigurationsdatei ist die globale technische Konfiguration des Fachv
 ## Beispiel ##
 
 **Globale Konfiguration**
+
+```
 # ==========================
 # == Datenbank-Verbindung ==
 # ==========================
@@ -39,4 +41,5 @@ plugins.execution.executionPersistenceJpa.db.pool.testWhileIdle=true
 plugins.execution.executionPersistenceJpa.db.pool.timeBetweenEvictionRunsMillis=1200000
 plugins.execution.executionPersistenceJpa.db.pool.minEvictableIdleTimeMillis=1800000
 plugins.execution.executionPersistenceJpa.db.pool.numTestsPerEvictionRun=5
-plugins.execution.executionPersistenceJpa.db.pool.defaultAutoCommit=false```
+plugins.execution.executionPersistenceJpa.db.pool.defaultAutoCommit=false
+```

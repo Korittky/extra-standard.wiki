@@ -1,7 +1,5 @@
 # eXTra-Konfiguration für CLI #
 
-**Inhaltsverzeichnis**
-
 
 # Einführung #
 

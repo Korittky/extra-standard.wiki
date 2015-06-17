@@ -1,5 +1,3 @@
-**Inhaltsverzeichnis**
-
 
 # Einführung #
 
@@ -21,15 +19,11 @@ Die anwendungsspezifische Builder Konfiguration gibt an, wie die Inputdaten in e
 
 Die wesentlichen Interfaces eines RequestBuilder sind auf dem Diagramm abgebildet.
 
-![http://extra-standard.googlecode.com/svn/wiki/images/extra-request-builder.png](http://extra-standard.googlecode.com/svn/wiki/images/extra-request-builder.png)
-
-
-
-
+![extra-request-builder.png](../wiki/images/extra-request-builder.png)
 
 
 # eXTra-RequestBuilder Nachrichtenaustausch #
 
 Auf dem folgenden Diagramm sind die Nachrichtenaustausch bei der Erstellung eines eXTra-Nachricht abgebildet.
 
-![http://extra-standard.googlecode.com/svn/wiki/images/extra-nachrichtenaustausch-requestbuilder.png](http://extra-standard.googlecode.com/svn/wiki/images/extra-nachrichtenaustausch-requestbuilder.png)
+![extra-nachrichtenaustausch-requestbuilder.png](../wiki/images/extra-nachrichtenaustausch-requestbuilder.png)

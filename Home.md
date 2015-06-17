@@ -11,7 +11,7 @@ Dieses Open-Source-Projekt wird von der **Deutschen Renten Versicherung** (http:
 
 <table cellpadding='20' border='0'>
 <blockquote><tr>
-<blockquote><td><a href='http://www.deutsche-rentenversicherung.de'><img src='http://extra-standard.googlecode.com/svn/wiki/images/logo-drv.png' /></a></td>
+<blockquote><td><a href='http://www.deutsche-rentenversicherung.de'><img src='wiki/images/logo-drv.png' /></a></td>
 <td><a href='http://www.rentenservice.com'><img src='wiki/images/logo-deutschepost.png' /></a>
 </td>
 </blockquote></tr>
@@ -20,6 +20,4 @@ Dieses Open-Source-Projekt wird von der **Deutschen Renten Versicherung** (http:
 
 Die Continuous-Integration-Plattform wurde von **CloudBees** DEV@cloud für Open-Source kostenlos zur Verfügung gestellt!
 
-[![images/cloudbees-build.png](images/cloudbees-build.png)](https://extra-standard.ci.cloudbees.com)
-[[/images/cloudbees-build.png]]
-![](/images/cloudbees-build.png)
+[![cloudbees-build-logo](wiki/images/cloudbees-build.png)](https://extra-standard.ci.cloudbees.com)

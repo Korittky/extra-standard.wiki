@@ -1,6 +1,3 @@
-**Inhaltsverzeichnis**
-
-
 
 # Einführung #
 

@@ -4,12 +4,13 @@ Das Data-Plugin versorgt die Applikation mit den entsprechenden Nutzdaten, die t
 
 Im folgenden Diagramm ist eine technische Zusammensetzung der Dataobjekten zusammengefasst.
 
-![http://extra-standard.googlecode.com/svn/wiki/images/input-data-plugin.png](http://extra-standard.googlecode.com/svn/wiki/images/input-data-plugin.png)
+![input-data-plugin.png](../wiki/images/input-data-plugin.png)
 
 Hier sind 3 Arten von Inputdaten abgebildet:
 
-| ContentInputData | Nutzdaten, Z.B. eine Datei|
+|Datentyp|Beschreibung|
 |:-----------------|:--------------------------|
+| ContentInputData | Nutzdaten, Z.B. eine Datei.|
 | DBQueryInputData | Ergebnisse einer Datenbankanfrage. |
 | CriteriaQueryInputData | Informationen zum Erstellen einer Anfrage an den eXTra-Server (z.B. Operator '=', Procedure 'Sterbemeldung'). |
 

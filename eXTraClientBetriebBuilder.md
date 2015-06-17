@@ -28,7 +28,8 @@ Erzeugter XML-Abschnitt
 ```
 
 Die meisten XML-Builder sind genau einem Profil-Element zugeordnet. Deshalb müssen sie in der Konfiguration nicht ausgewählt werden.
-## Übersicht über alle XML-Builder ##
+## Übersicht über aller XML-Builder ##
+
 | **Name** | **XML-Element** | **Klasse** |
 |:---------|:----------------|:-----------|
 | [configurableSMTPContactsPluginsBuilder](eXTraClientXMLBuilderconfigurableSMTPContactsPluginsBuilder.md) | xplg:Contacts | de.extra.client.core.builder.impl.plugins.ConfigurableSMTPContactsPluginsBuilder |

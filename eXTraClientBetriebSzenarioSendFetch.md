@@ -10,7 +10,10 @@ Das Verfahren _Send-Fetch_ arbeitet in drei Phasen:
 
 Im folgenden wird beschrieben, wie das Szenario Send-Fetch auf einem Windows-Rechner eingerichtet werden kann (Anpassung an andere Betriebssysteme (z.B. Linux) mit überschaubarem Aufwand möglich). Folgende Schritte müssen durchgeführt werden:
 
-
+* [Auslieferungsarchive auspacken](#auslieferungsarchive-auspacken)
+* [Datenbank anlegen](#datenbank-anlegen)
+* [Datenbankverbindung eintragen](#datenbankverbindung-eintragen)
+* [Szenario durchführen](#szenario-durchführen)
 
 ## Auslieferungsarchive auspacken ##
 
@@ -51,6 +54,7 @@ D:\eXTra
 ### Verzeichnisbeschreibung ###
 
 Im folgenden werden die Verzeichnisse des Verfahrens Send-Fetch beschrieben (unter fachverfahren/extra-scenario-sendfetch):
+
 | **Verzeichnis** | **Beschreibung** |
 |:----------------|:-----------------|
 | /bin | Hier befinden sich ausführbare Batch-Dateien (Windows) für die Phasen 1 bis 3 (phase1.bat, phase2.bat, phase3.bat). |
@@ -73,7 +77,7 @@ Mit folgenden SQL-Skripten wird diese Datenbank initial aufgebaut und befüllt:
 | extra-client \ sql \ V2 createInitialData.sql | Initiale Datenbefüllung |
 | extra-scenario-sendfetch \ sql \ V3 createInitialData.sql | Initiale Datenbefüllung für das Szenario Send-Fetch |
 
-Die Skripte können mit einem DB-Administrierungswerkzeug oder mit Flyway (http://code.google.com/p/flyway/) ausgeführt werden.
+Die Skripte können mit einem DB-Administrierungswerkzeug oder mit Flyway (http://flywaydb.org/) ausgeführt werden.
 
 ## Datenbankverbindung eintragen ##
 

@@ -1,8 +1,5 @@
 # eXTra-Profiling-Anwendungsarchitektur #
 
-**Inhaltsverzeichnis**
-
-
 # Projektbeschreibung #
 
 ## eXTra Standard ##
@@ -22,7 +19,7 @@ Das Ergebnis dieser Profilierung wird in einer sogenannten Profilkonfiguration (
 Aus einer Profilkonfiguration kann das fachspezifische eXTra Schema generiert werden. Optional erzeugt das XSD Profiling Tool eine PDF-Dokumentation mit den verwendeten Elementen und ggf. im Zuge der Profilierung hinterlegten Anmerkungen.
 
 
-![http://extra-standard.googlecode.com/svn/wiki/images/extra-profiling-swing-ui.jpg](http://extra-standard.googlecode.com/svn/wiki/images/extra-profiling-swing-ui.jpg)
+![extra-profiling-swing-ui.jpg](../wiki/images/extra-profiling-swing-ui.jpg)
 
 
 

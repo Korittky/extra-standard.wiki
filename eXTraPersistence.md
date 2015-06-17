@@ -1,8 +1,5 @@
 # eXTra-Client-Persistenz #
 
-**Inhaltsverzeichnis**
-
-
 
 # Einführung #
 

@@ -2,19 +2,24 @@
 
 **Inhaltsverzeichnis**
 
-
+* [eXTra-Architektur](#extra-architektur)
+* [Analogie zum Briefumschlag und Brief](#analogie-zum-briefumschlag-und-brief)
+* [Client- und Server-Kommunikation](#client--und-server-kommunikation)
+* [Ebenen, Kommunikation und Rollen](#ebenen-kommunikation-und-rollen)
+* [Profilierung](#profilierung)
+* [Plugins](#plugins)
 
 # Analogie zum Briefumschlag und Brief #
 
 eXTra (**Briefumschlag**) schreibt die Struktur der zu transportierenden Daten (**Brief**) _**nicht**_ vor! Der Briefumschlag wird per Client- und Server-Kommunikation übertragen. Das Protokoll (**Zusteller**) für die Client- und Server-Kommunikation (FTP, HTTP, SMTP, ...) ist ebenfalls offen und kann frei ausgewählt werden.
 
-![http://extra-standard.googlecode.com/svn/wiki/images/extra-arc-briefumschlag.jpg](http://extra-standard.googlecode.com/svn/wiki/images/extra-arc-briefumschlag.jpg)
+![extra-arc-briefumschlag.jpg](../wiki/images/extra-arc-briefumschlag.jpg)
 
 # Client- und Server-Kommunikation #
 
 eXTra basiert auf einer **Client-** und **Server-Architektur**.
 
-![http://extra-standard.googlecode.com/svn/wiki/images/extra-client-server.jpg](http://extra-standard.googlecode.com/svn/wiki/images/extra-client-server.jpg)
+![extra-client-server.jpg](../wiki/images/extra-client-server.jpg)
 
 # Ebenen, Kommunikation und Rollen #
 
