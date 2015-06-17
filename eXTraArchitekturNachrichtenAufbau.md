@@ -19,7 +19,7 @@ Die anwendungsspezifische Builder Konfiguration gibt an, wie die Inputdaten in e
 
 Die wesentlichen Interfaces eines RequestBuilder sind auf dem Diagramm abgebildet.
 
-![extra-request-builder.png](../images/extra-request-builder.png)
+![extra-request-builder.png](../wiki/images/extra-request-builder.png)
 
 
 # eXTra-RequestBuilder Nachrichtenaustausch #
