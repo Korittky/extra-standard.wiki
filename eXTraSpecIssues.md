@@ -2,9 +2,6 @@
 
 
 Im Rahmen der eXTra-Client Entwicklung wurden folgende Fragen bzw. Anmerkungen bzgl. der eXTra-Spezifikation festgehalten.
-Die Punkte werden im Wiki festgehalten und von Lofi Dewanto an die AWV herangetragen. Link: http://code.google.com/p/extra-standard/wiki/eXTraSpecIssues
-
-
 
 ## a) Ablage von Nutzdaten ##
 
