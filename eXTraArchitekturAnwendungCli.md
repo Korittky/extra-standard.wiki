@@ -16,11 +16,11 @@ Um diese Ziele zu erreichen, wurde zugunsten eines Plugin-Systems auf eine starr
 So lässt sich der Client individuell auf die Bedürfnisse des jeweiligen Verfahrens und der Systemumgebung, in der er verwendet werden soll, anpassen.
 Die Plugins haben dazu fest definierte Schnittstellen nach außen, über welche sie untereinander kommunizieren. Die Implementierungsabhängigkeit der einzelnen Plugins und Core-Library wird wie folgt definiert:
 
-![extra-cli-app-architecture.png](../wiki/images/extra-cli-app-architecture.png)
+![extra-cli-app-architecture.png](images/extra-cli-app-architecture.png)
 
 Folgende Interfaces stehen als zentrale Schnittstellen in der eXTra-Verarbeitung zur Verfügung:
 
-![extra-plugin-interfaces.png](../wiki/images/extra-plugin-interfaces.png)
+![extra-plugin-interfaces.png](images/extra-plugin-interfaces.png)
 
 In Core-Library (extra-core) der Klasse _ClientCore_ in der Methode _buildRequest_ werden die einzelnen Aufrufe der Plugins gesteuert. Mit Hilfe des folgenden Sequenzdiagramms wird der Sachverhalt grafisch dargestellt:
 
@@ -68,7 +68,7 @@ Bei Verfahren in denen eine Antwort in Form einer eXTra-Response erwartet wird, 
 
 
 ## Responseprocess-Plugin (extra-responseprocessplugin-sample) ##
-Noch zu definieren, siehe: http://code.google.com/p/extra-standard/issues/detail?id=4
+Noch zu definieren, siehe: https://github.com/extra-standard/extra-standard/issues/4
 
 
 # Implementierung #
@@ -123,7 +123,7 @@ Die Response von der Server-Anwendung wird ausgewertet und auf dem Dateisystem a
 Beim Abruf der Verarbeitungsergebnisse wird neben dem Report auch jedes Paket einzeln als Antwort auf dem Dateisystem abgelegt. Als Dateiname dient die eindeutige ResponseID.
 
 ### Responseprocess-Plugin ###
-Noch zu definieren, siehe: http://code.google.com/p/extra-standard/issues/detail?id=4
+Noch zu definieren, siehe: https://github.com/extra-standard/extra-standard/issues/4
 
 
 # Anpassen an die Systemumgebung #
