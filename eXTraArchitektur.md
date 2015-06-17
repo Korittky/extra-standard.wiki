@@ -15,7 +15,7 @@ eXTra (**Briefumschlag**) schreibt die Struktur der zu transportierenden Daten (
 
 ![extra-arc-briefumschlag.jpg](../wiki/images/extra-arc-briefumschlag.jpg)
 
-# Client- und Server-Kommunikation #
+## Client- und Server-Kommunikation
 
 eXTra basiert auf einer **Client-** und **Server-Architektur**.
 
