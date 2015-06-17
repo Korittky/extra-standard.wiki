@@ -9,6 +9,6 @@ Die Exceptions in eXTra-Client leiten von der Klasse ExtraRuntimeException ab un
 
 In dem folgendem Diagram sind die Exception grafisch dargestellt.
 
-![exception-hierarchie.png](../wiki/images/exception-hierarchie.png)
+![exception-hierarchie.png](images/exception-hierarchie.png)
 
 Alle Exception leiten von dem ExtraRuntimeException ab und beinhalten einen ExceptionCode. Bei der Auswertung der Exception wird ExceptionCode berücksichtigt.
