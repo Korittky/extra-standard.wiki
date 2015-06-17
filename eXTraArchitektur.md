@@ -9,13 +9,12 @@
 eXTra (**Briefumschlag**) schreibt die Struktur der zu transportierenden Daten (**Brief**) _**nicht**_ vor! Der Briefumschlag wird per Client- und Server-Kommunikation übertragen. Das Protokoll (**Zusteller**) für die Client- und Server-Kommunikation (FTP, HTTP, SMTP, ...) ist ebenfalls offen und kann frei ausgewählt werden.
 
 ![extra-arc-briefumschlag.jpg](../wiki/images/extra-arc-briefumschlag.jpg)
-[![cloudbees-build-logo](../wiki/images/cloudbees-build.png)](https://extra-standard.ci.cloudbees.com)
 
 # Client- und Server-Kommunikation #
 
 eXTra basiert auf einer **Client-** und **Server-Architektur**.
 
-![extra-client-server.jpg](wiki/images/extra-client-server.jpg)
+![extra-client-server.jpg](../wiki/images/extra-client-server.jpg)
 
 # Ebenen, Kommunikation und Rollen #
 
