@@ -1,8 +1,5 @@
 Hier werden sämtliche Präsentationen und Artikel über eXTra gesammelt.
 
-**Inhaltsverzeichnis**
-
-
 # Präsentationen #
 
 ## Entwicklungsworkshop Post-Tower, Bonn (Deutsche Post Renten Service) am 29.11.2012 ##
