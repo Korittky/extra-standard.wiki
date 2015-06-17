@@ -2,12 +2,12 @@
 
 **Inhaltsverzeichnis**
 
-* [eXTra-Architektur](#eXTra-Architektur)
-* [Analogie zum Briefumschlag und Brief](#Analogie-zum-Briefumschlag-und-Brief)
+* [eXTra-Architektur](#extra-architektur)
+* [Analogie zum Briefumschlag und Brief](#analogie-zum-briefumschlag-und-brief)
 * [Client- und Server-Kommunikation](#client--und-server-kommunikation)
-* [Ebenen, Kommunikation und Rollen](#Ebenen,-Kommunikation-und-Rollen)
-* [Profilierung](#Profilierung)
-* [Plugins](#Plugins)
+* [Ebenen, Kommunikation und Rollen](#ebenen,-kommunikation-und-rollen)
+* [Profilierung](#profilierung)
+* [Plugins](#plugins)
 
 # Analogie zum Briefumschlag und Brief #
 
