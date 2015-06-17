@@ -1,8 +1,5 @@
 # eXTra Client CLI und Fachverfahren Scenario Send Fetch sowie Fachverfahren Sterbedaten-Ausland Italien und Luxemburg Version 1.0.0 FINAL #
 
-**Inhaltsverzeichnis**
-
-
 # Konformität zur eXTra-Spezifikation #
   * Unterstützte Spezifikationsversion: 1.3
   * Unterstützte Szenarien: Sende-/Holbetrieb mit drei Phasen
