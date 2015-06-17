@@ -5,7 +5,9 @@ In dieser Datei können spezielle Einstellungen eingetragen werden, die die Eins
   * Webservice-Adresse (eXTra-Server)
 
 ## Beispiel ##
-**Fachverfahren Sterbedatenaustausch Phase 1**# =========================================================
+**Fachverfahren Sterbedatenaustausch Phase 1**
+```
+# =========================================================
 # == Sterbedatenaustausch Ausland zwischen DSRV und DPRS ==
 # == Benutzerkonfigurationsdatei Phase 1 Italien         ==
 # == Bitte Einstellungen anpassen!                       ==
@@ -35,4 +37,5 @@ plugins.execution.executionPersistenceJpa.database.password=extracli
 # ================================
 # == Webservices (eXTra Server) ==
 # ================================
-webservice.endpoint.url=http://localhost:8088/mockExtraSterbedatenausPhase1```
+webservice.endpoint.url=http://localhost:8088/mockExtraSterbedatenausPhase1
+```
