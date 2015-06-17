@@ -32,7 +32,7 @@ Die meisten XML-Builder sind genau einem Profil-Element zugeordnet. Deshalb müs
 
 | **Name** | **XML-Element** | **Klasse** |
 |:---------|:----------------|:-----------|
-| [configurableSMTPContactsPluginsBuilder](eXTraClientXMLBuilderconfigurableSMTPContactsPluginsBuilder.md) | xplg:Contacts | de.extra.client.core.builder.impl.plugins.ConfigurableSMTPContactsPluginsBuilder |
+| [configurableSMTPContactsPluginsBuilder](eXTraClientXMLBuilderconfigurableSMTPContactsPluginsBuilder) | xplg:Contacts | de.extra.client.core.builder.impl.plugins.ConfigurableSMTPContactsPluginsBuilder |
 | dataSourceConfigurablePluginsBuilder | xplg:DataSource | de.extra.client.core.builder.impl.plugins.DataSourceConfigurablePluginsBuilder |
 | dataSourceInputDataPluginsBuilder | xplg:DataSource | de.extra.client.core.builder.impl.plugins.DataSourceInputDataPluginsBuilder |
 | dataSourcePluginsBuilder | xplg:DataSource | de.extra.client.core.builder.impl.plugins.DataSourcePluginsBuilder |
@@ -46,7 +46,7 @@ Die meisten XML-Builder sind genau einem Profil-Element zugeordnet. Deshalb müs
 | !transportBodyFileInputBase64CharSequenceBuilder | xcpt:Base64CharSequence | de.extra.client.core.builder.impl.components.TransportBodyFileInputBase64CharSequenceBuilder |
 | transportBodyRequestConfirmationOfReceiptSequenceBuilder | xcpt:ElementSequence | de.extra.client.core.builder.impl.components.TransportBodyRequestConfirmationOfReceiptSequenceBuilder |
 | TransportBodyRequestListOfConfirmationOfReceiptSequenceBuilder | xcpt:ElementSequence | de.extra.client.core.builder.impl.components.TransportBodyRequestListOfConfirmationOfReceiptSequenceBuilder |
-| [transportBodyRequestQueryElementSequenceBuilder](eXTraClientXMLBuilderTransportBodyRequestQueryElementSequenceBuilder.md) | xcpt:ElementSequence | de.extra.client.core.builder.impl.components.TransportBodyRequestQueryElementSequenceBuilder |
+| [transportBodyRequestQueryElementSequenceBuilder](eXTraClientXMLBuilderTransportBodyRequestQueryElementSequenceBuilder) | xcpt:ElementSequence | de.extra.client.core.builder.impl.components.TransportBodyRequestQueryElementSequenceBuilder |
 | transportHeaderReceiverBuilder | xcpt:Receiver | de.extra.client.core.builder.impl.components.TransportHeaderReceiverBuilder |
 | transportHeaderRequestDetailsBuilder | xcpt:RequestDetails | de.extra.client.core.builder.impl.components.TransportHeaderRequestDetailsBuilder |
 | transportHeaderSenderBuilder | xcpt:Sender | de.extra.client.core.builder.impl.components.TransportHeaderSenderBuilder |
