@@ -1,6 +1,3 @@
-**Inhaltsverzeichnis**
-
-
 # Betriebsanleitung #
 
 In der Betriebsanleitung wird beschrieben, wie der eXTra-Client zur Konfiguration und Betrieb von Fachverfahren verwendet werden kann. Die Auslieferungsversion des eXTra-Clients besteht aus einem zip-Archiv (z.B. extra-cli-1.0.0.zip). In diesem befindet sich der Basisteil. Die einzelnen Fachverfahren können getrennt vom Basisteil entwickelt werden und werden jeweils in gesonderten zip-Archiven ausgeliefert.
@@ -10,14 +7,14 @@ Der eXTra-Client unterstützt mehrere Kommunikationsabläufe, z.B.:
   * Ergebnisse vom eXTra-Server anfordern.
   * Bestätigungen an den eXTra-Server senden
 
-Die Kommunikationsabläufe werden von dem eXTra-Client in einer [Datenbank](eXTraClientBetriebDatenbank.md) protokolliert (die Skripte zum Aufbau der Datenbank befinden sich in der Auslieferungsversion). Dies ist notwendig, da spätere Phasen eventuell Ergebnisse von Vorgängerphasen benötigen (z.B. Empfangsbestätigung von Dateien).
+Die Kommunikationsabläufe werden von dem eXTra-Client in einer [Datenbank](eXTraClientBetriebDatenbank) protokolliert (die Skripte zum Aufbau der Datenbank befinden sich in der Auslieferungsversion). Dies ist notwendig, da spätere Phasen eventuell Ergebnisse von Vorgängerphasen benötigen (z.B. Empfangsbestätigung von Dateien).
 
 Der eXTra-Client kann so konfiguriert werden, das mehrstufige Fachverfahren (z.B. Sterbedatenabgleich) ohne Programmänderungen realisiert werden können. Falls noch Funktionalität fehlt, kann der eXTra-Client durch das Entwickeln neuer Plugins erweitert werden.
 
-Auf der Seite [eXTraClientBetriebSzenarioSendFetch](eXTraClientBetriebSzenarioSendFetch.md) wird exemplarisch die Installation des eXTra-Clients mit einem technischen Referenzverfahren beschrieben.
+Auf der Seite [eXTraClientBetriebSzenarioSendFetch](eXTraClientBetriebSzenarioSendFetch) wird exemplarisch die Installation des eXTra-Clients mit einem technischen Referenzverfahren beschrieben.
 
 # Anforderungen an den Betriebsrechner #
-Der eXTra-Client wird als Java Anwendung ausgeliefert und benötigt eine Java 6 Laufzeitumgebung. Er ist nicht an ein spezielles Betriebssystem gebunden. Für die Protokollierung des Kommuninkationsablaufes wird eine Datenbank benötigt (siehe [Datenbank](eXTraClientBetriebDatenbank.md)). Für den Kommunikationsablauf müssen evtl. bestimmte Externe eXTra-Server erreichbar sein.
+Der eXTra-Client wird als Java Anwendung ausgeliefert und benötigt eine Java 6 Laufzeitumgebung. Er ist nicht an ein spezielles Betriebssystem gebunden. Für die Protokollierung des Kommuninkationsablaufes wird eine Datenbank benötigt (siehe [Datenbank](eXTraClientBetriebDatenbank)). Für den Kommunikationsablauf müssen evtl. bestimmte Externe eXTra-Server erreichbar sein.
 
 # Bestandteile der Basisversion (extraClient) #
 
@@ -43,7 +40,7 @@ Die Bereitstellung einer Version erfolgt in diesen Schritten:
   * eXTra-Client Datenbank einrichten, initialisieren oder updaten (z.B. über mitgeliefertes SQL-Skript).
   * Batch-Dateien für den Aufruf der Fachverfahren im Ordner _bin_ erstellen bzw. anpassen
 
-Genauere Informationen zur Einrichtung eines Fachverfahrens befinden sich in der Dokumentation des jeweiligen Fachverfahrens. Beispiel siehe [eXTraClientBetriebSzenarioSendFetch](eXTraClientBetriebSzenarioSendFetch.md).
+Genauere Informationen zur Einrichtung eines Fachverfahrens befinden sich in der Dokumentation des jeweiligen Fachverfahrens. Beispiel siehe [eXTraClientBetriebSzenarioSendFetch](eXTraClientBetriebSzenarioSendFetch).
 
 ## Konfiguration ##
 Alle Konfigurationsdateien für einen Anwendungsfall befinden sich üblicherweise in einem Verzeichnis (z.B. conf). Dieses Verzeichnis wird beim Aufruf des eXTra-Clients als Parameter übergeben.
@@ -51,12 +48,12 @@ Folgende Dateien bilden die Konfigurationsdaten für ein Fachverfahren:
 
 | **Datei** | **Beschreibung** |
 |:----------|:-----------------|
-| [extra-global.properties](eXTraClientGlobalConfig.md) | Globale Konfigurationsdatei. In dieser Datei werden werden z.B. die Verbindungsparameter zur Datenbank konfiguriert. |
-| [extra-properties-basic.properties](eXTraClientBetriebConfigBasis.md) | Zentrale Konfigurationsdatei. Besteht aus Attribut-Werte Paaren (Java-properties Format). In dieser Datei werden z.B. das Fachverfahren, die Plugins und die XML-Builder konfiguriert. |
-| [extra-properties-user.properties](eXTraClientBetriebConfigUser.md) | Ergänzende/überschreibende Einstellungen. Üblicherweise sind hier die Verbindungsparameter zur Webservice-Zieladresse abgelegt. |
-| [extra-mandant-xxx.properties](eXTraClientMandatorConfig.md) | Globale Mandantenkonfigurationsdatei. Optional, wobei _xxx_ der Name des Mandanten darstellt. Das Verzeichnis muss den Namen des angegebenen Mandanten tragen unter unterhalb der über -g angegebenen globalen Konfigurationsverzeichnisses liegen. In dieser Datei werden z.B. Parameter zum eXTra-Server (Endpoint Webservice) konfiguriert. |
-| [logging-config.xml](eXTraClientBetriebLogging.md) | Logging Einstellungen (z.B. Name der Logfiles und Loglevel) |
-| [profile.xml](eXTraClientBetriebConfigProfile.md) | eXTra-Profil Datei (siehe eXTra Standard). In der Profil-Date sind die Elemente des Extra-Standards aufgeführt, die zur Kommunikation zwischen Client und Server verwendet werden sollen (Der Name ist frei wählbar.)|
+| [extra-global.properties](eXTraClientGlobalConfig) | Globale Konfigurationsdatei. In dieser Datei werden werden z.B. die Verbindungsparameter zur Datenbank konfiguriert. |
+| [extra-properties-basic.properties](eXTraClientBetriebConfigBasis) | Zentrale Konfigurationsdatei. Besteht aus Attribut-Werte Paaren (Java-properties Format). In dieser Datei werden z.B. das Fachverfahren, die Plugins und die XML-Builder konfiguriert. |
+| [extra-properties-user.properties](eXTraClientBetriebConfigUser) | Ergänzende/überschreibende Einstellungen. Üblicherweise sind hier die Verbindungsparameter zur Webservice-Zieladresse abgelegt. |
+| [extra-mandant-xxx.properties](eXTraClientMandatorConfig) | Globale Mandantenkonfigurationsdatei. Optional, wobei _xxx_ der Name des Mandanten darstellt. Das Verzeichnis muss den Namen des angegebenen Mandanten tragen unter unterhalb der über -g angegebenen globalen Konfigurationsverzeichnisses liegen. In dieser Datei werden z.B. Parameter zum eXTra-Server (Endpoint Webservice) konfiguriert. |
+| [logging-config.xml](eXTraClientBetriebLogging) | Logging Einstellungen (z.B. Name der Logfiles und Loglevel) |
+| [profile.xml](eXTraClientBetriebConfigProfile) | eXTra-Profil Datei (siehe eXTra Standard). In der Profil-Date sind die Elemente des Extra-Standards aufgeführt, die zur Kommunikation zwischen Client und Server verwendet werden sollen (Der Name ist frei wählbar.)|
 
 ### Passwortverschlüsselung in Konfigurationsdateien ###
 
@@ -156,43 +153,48 @@ Die Aufrufe werden über den Parametrisierten Aufruf der Datei 'extra.bat' durch
 
 ##### Aufruf Phase 1: Senden einer Datei an den eXTra-Server #####
 ```
-extra.bat -g ..\..\global -c conf\luxemburg\phase1 -m DRV -l ..\..\logs -b ..\..\backup\phase1```
+extra.bat -g ..\..\global -c conf\luxemburg\phase1 -m DRV -l ..\..\logs -b ..\..\backup\phase1
+```
 
 ##### Aufruf Phase 2: Empfang von 3 Dateien vom eXTra-Server #####
 ```
-extra.bat -g ..\..\global -c conf\luxemburg\phase2 -m DRV -l ..\..\logs -b ..\..\backup\phase1```
+extra.bat -g ..\..\global -c conf\luxemburg\phase2 -m DRV -l ..\..\logs -b ..\..\backup\phase1
+```
 Folgende drei Dateien hat der eXTra-Client empfangen und im Dateisystem abgelegt:
 
-![http://extra-standard.googlecode.com/svn/wiki/images/betrieb_nach_phase2_dateien_empfangen.png](http://extra-standard.googlecode.com/svn/wiki/images/betrieb_nach_phase2_dateien_empfangen.png)
+![betrieb_nach_phase2_dateien_empfangen.png](../wiki/images/betrieb_nach_phase2_dateien_empfangen.png)
 
 ##### Verarbeitung der Dateien #####
 Die drei Dateien werden von einer externen Anwendung verarbeitet. Dem eXTra-Client soll das Verarbeitungsergebnis der drei Dateien gemeldet werden. In der Kommunikations-Tabelle (COMMUNICATION\_PROTOCOL) vermerkt der eXTra-Client dieses Ergebnis. Nur erfolgreich verarbeitete Dateien meldet der eXTra-Client in Phase 3 an den Server. Nach Aufruf von Phase 2 hat die Tabelle COMMUNICATION\_PROTOCOL diesen Inhalt:
 
-![http://extra-standard.googlecode.com/svn/wiki/images/betrieb_nach_phase2_status.png](http://extra-standard.googlecode.com/svn/wiki/images/betrieb_nach_phase2_status.png)
+![betrieb_nach_phase2_status.png](../wiki/images/betrieb_nach_phase2_status.png)
 
 Die Verarbeitungsergebnisse werden dem eXTra-Client gemeldet:
 
   * Erfolgreiche Verarbeitung einer Datei dem eXTra-Client melden (Endung 676):
 ```
-extra.bat -g ..\..\global -c conf\luxemburg\phase2 -m DRV -oc "FIKELA.PRD.DS.LU2013-08-28 10-01-34.676"```
+extra.bat -g ..\..\global -c conf\luxemburg\phase2 -m DRV -oc "FIKELA.PRD.DS.LU2013-08-28 10-01-34.676"
+```
 
   * Fehlerhafte Verarbeitung einer Datei dem eXTra-Client melden (Endung 693):
 ```
- extra.bat -g ..\..\global -c conf\luxemburg\phase2 -m DRV -of "FIKELA.PRD.DS.LU2013-08-28 10-01-34.693"```
+ extra.bat -g ..\..\global -c conf\luxemburg\phase2 -m DRV -of "FIKELA.PRD.DS.LU2013-08-28 10-01-34.693"
+```
 
 In der Tabelle COMMUNICATION\_PROTOCOL sieht man die Verarbeitungsergebnisse:
 
-![http://extra-standard.googlecode.com/svn/wiki/images/betrieb_nach_phase2_status_meldung.png](http://extra-standard.googlecode.com/svn/wiki/images/betrieb_nach_phase2_status_meldung.png)
+![betrieb_nach_phase2_status_meldung.png](../wiki/images/betrieb_nach_phase2_status_meldung.png)
 
 ##### Aufruf Phase 3: Bestätigung der erfolgreich verarbeiteten Dateien an den eXTra-Server #####
 In Phase 3 werden erfolgreich verarbeitete Dateien dem eXTra-Server über diesen Aufruf bestätigt.
 
 ```
-extra.bat -g ..\..\global -c conf\luxemburg\phase3 -m DRV -l ..\..\logs -b ..\..\backup\phase1```
+extra.bat -g ..\..\global -c conf\luxemburg\phase3 -m DRV -l ..\..\logs -b ..\..\backup\phase1
+```
 
 Nach Aufruf der Phase 3 darf nur die Datei '...676' als erfolgreich verarbeitet gemeldet worden sein. In der Tabelle COMMUNICATION\_PROTOCOL ist ein entsprechender Eintrag vorhanden:
 
-![http://extra-standard.googlecode.com/svn/wiki/images/betrieb_nach_phase3_bestaetigung.png](http://extra-standard.googlecode.com/svn/wiki/images/betrieb_nach_phase3_bestaetigung.png)
+![betrieb_nach_phase3_bestaetigung.png](../wiki/images/betrieb_nach_phase3_bestaetigung.png)
 
 
 
