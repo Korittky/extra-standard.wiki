@@ -8,8 +8,9 @@ Im folgenden Diagramm ist eine technische Zusammensetzung der Dataobjekten zusam
 
 Hier sind 3 Arten von Inputdaten abgebildet:
 
-| ContentInputData | Nutzdaten, Z.B. eine Datei|
+|Datentyp|Beschreibung|
 |:-----------------|:--------------------------|
+| ContentInputData | Nutzdaten, Z.B. eine Datei.|
 | DBQueryInputData | Ergebnisse einer Datenbankanfrage. |
 | CriteriaQueryInputData | Informationen zum Erstellen einer Anfrage an den eXTra-Server (z.B. Operator '=', Procedure 'Sterbemeldung'). |
 
