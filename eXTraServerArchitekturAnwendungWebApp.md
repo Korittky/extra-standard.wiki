@@ -1,6 +1,5 @@
 # eXTra-WebApp-Anwendungsarchitektur (Webanwendung - eXTra-Server) #
 
-**Inhaltsverzeichnis**
 
 
 # STATUS: DRAFT! #
