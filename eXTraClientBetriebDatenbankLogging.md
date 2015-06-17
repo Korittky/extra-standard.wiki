@@ -20,7 +20,7 @@ Dabei erfolgen die Schritte PHASE2 und PHASE3 abhängig voneinander. Die Bestät
 
 Konfiguration für das Fachverfahren Sterbedatenabgleich sieht wie folgt aus:
 
-![http://extra-standard.googlecode.com/svn/wiki/images/eXTra-konfiguration-sterbemeldungausland.jpg](http://extra-standard.googlecode.com/svn/wiki/images/eXTra-konfiguration-sterbemeldungausland.jpg)
+![eXTra-konfiguration-sterbemeldungausland.jpg](../wiki/images/eXTra-konfiguration-sterbemeldungausland.jpg)
 
 ## Nachverfolgung gesamter PHASEN ##
 
@@ -81,7 +81,7 @@ and  COMMUNICATION_PROTOCOL.INPUT_DATA_QUALIFIER = 'CONTENT'
 Die Ergebnisse dieser Abfrage sehen wie folgt aus:
 
 
-![http://extra-standard.googlecode.com/svn/wiki/images/dblog-sterbedatenausland-phase1.jpg](http://extra-standard.googlecode.com/svn/wiki/images/dblog-sterbedatenausland-phase1.jpg)
+![dblog-sterbedatenausland-phase1.jpg](../wiki/images/dblog-sterbedatenausland-phase1.jpg)
 
 Über die Datenbank können folgende Sachverhalte nachvollzogen werden:
 
@@ -121,7 +121,7 @@ and PROCEDURE.NAME = 'SterbemeldungAusland'
 Die Ergebnisse dieser Abfrage sehen wie folgt aus:
 
 
-![http://extra-standard.googlecode.com/svn/wiki/images/dblog-sterbedatenausland-phase2.jpg](http://extra-standard.googlecode.com/svn/wiki/images/dblog-sterbedatenausland-phase2.jpg)
+![dblog-sterbedatenausland-phase2.jpg](../wiki/images/dblog-sterbedatenausland-phase2.jpg)
 
 Über die Datenbank können folgende Punkte nachvolzogen werden:
 
@@ -168,7 +168,7 @@ and PROCEDURE.NAME = 'SterbemeldungAusland'
 Die Ergebnisse dieser Abfrage sehen wie folgt aus:
 
 
-![http://extra-standard.googlecode.com/svn/wiki/images/dblog-sterbedatenausland-phase3.jpg](http://extra-standard.googlecode.com/svn/wiki/images/dblog-sterbedatenausland-phase3.jpg)
+![dblog-sterbedatenausland-phase3.jpg](../wiki/images/dblog-sterbedatenausland-phase3.jpg)
 
 Die Ergebnisse der Ausführung der PHASE3 zeigen, dass die in der PHASE2  abgeholten Daten mit dem INPUT\_IDENTIFIER (RESPONSE\_ID des Servers) 110016, 110017, 110018 erfolgreich von der Fachanwendung verarbeitet worden sind und gegenüber dem Server bestätigt wurden.
 
